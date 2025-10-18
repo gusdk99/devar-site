@@ -1,0 +1,30 @@
+{
+  "DV-01": [
+    {
+      "name": "Mina",
+      "rating": 5,
+      "text": {
+        "ko": "핏이 깔끔하고 좋아요.",
+        "en": "Clean fit. Love it."
+      }
+    },
+    {
+      "name": "Jay",
+      "rating": 4,
+      "text": {
+        "ko": "원단이 부드러워요.",
+        "en": "Fabric is soft."
+      }
+    }
+  ],
+  "DV-11": [
+    {
+      "name": "Sol",
+      "rating": 5,
+      "text": {
+        "ko": "기본템으로 최고.",
+        "en": "Perfect essential."
+      }
+    }
+  ]
+}

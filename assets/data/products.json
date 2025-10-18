@@ -1,0 +1,68 @@
+[
+  {
+    "sku": "DV-01",
+    "name": {
+      "ko": "Mono Piece — DV-01",
+      "en": "Mono Piece — DV-01"
+    },
+    "price": 49000,
+    "category": "TOP",
+    "image": "assets/images/products/p1.jpg",
+    "payUrl": "https://pay.example.com/DV-01"
+  },
+  {
+    "sku": "DV-02",
+    "name": {
+      "ko": "Mono Piece — DV-02",
+      "en": "Mono Piece — DV-02"
+    },
+    "price": 59000,
+    "category": "TOP",
+    "image": "assets/images/products/p2.jpg",
+    "payUrl": "https://pay.example.com/DV-02"
+  },
+  {
+    "sku": "DV-03",
+    "name": {
+      "ko": "Mono Piece — DV-03",
+      "en": "Mono Piece — DV-03"
+    },
+    "price": 69000,
+    "category": "TOP",
+    "image": "assets/images/products/p3.jpg",
+    "payUrl": "https://pay.example.com/DV-03"
+  },
+  {
+    "sku": "DV-11",
+    "name": {
+      "ko": "Mono Bottom — DV-11",
+      "en": "Mono Bottom — DV-11"
+    },
+    "price": 69000,
+    "category": "BOTTOM",
+    "image": "assets/images/products/p4.jpg",
+    "payUrl": "https://pay.example.com/DV-11"
+  },
+  {
+    "sku": "DV-12",
+    "name": {
+      "ko": "Mono Bottom — DV-12",
+      "en": "Mono Bottom — DV-12"
+    },
+    "price": 79000,
+    "category": "BOTTOM",
+    "image": "assets/images/products/p5.jpg",
+    "payUrl": "https://pay.example.com/DV-12"
+  },
+  {
+    "sku": "DV-21",
+    "name": {
+      "ko": "Mono Acc — DV-21",
+      "en": "Mono Acc — DV-21"
+    },
+    "price": 39000,
+    "category": "ACC",
+    "image": "assets/images/products/p6.jpg",
+    "payUrl": "https://pay.example.com/DV-21"
+  }
+]

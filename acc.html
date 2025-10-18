@@ -1,0 +1,77 @@
+<!doctype html><html lang='ko'><head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DEVAR — ACC</title>
+  <meta name="description" content="Evolve with Intention — 의도된 변화">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="site.webmanifest">
+  <meta property="og:title" content="DEVAR — ACC">
+  <meta property="og:description" content="Evolve with Intention — 의도된 변화">
+  <meta property="og:type" content="website">
+  <link rel="stylesheet" href="styles.css">
+</head><body>
+<header class="site-header">
+  <div class="wrap header-flex">
+    <div class="nav-left">
+      <a href="#" class="icon-btn" id="btn-menu" aria-label="메뉴 열기">≡</a>
+      <a href="#" class="icon-btn" id="btn-search" aria-label="검색 열기">🔍</a>
+    </div>
+    <a class="logo" href="index.html" aria-label="DEVAR 홈">
+      <img src="assets/images/logo/devar-logo-on-black.svg" alt="DEVAR 로고" class="site-logo">
+    </a>
+    <div class="nav-right">
+      <a href="login.html" class="icon-btn" aria-label="로그인">👤</a>
+      <a href="cart.html" class="icon-btn" aria-label="장바구니" style="position:relative;">👜
+        <span id="cart-count" style="position:absolute; top:-6px; right:-6px; min-width:18px; height:18px; font-size:12px; background:#fff; color:#000; border-radius:999px; display:none; align-items:center; justify-content:center; padding:0 5px;"></span>
+      </a>
+    </div>
+  </div>
+</header>
+<div class="side-overlay" id="side-overlay"></div>
+<aside class="side-menu" id="side-menu">
+  <a href="index.html" data-i18n="nav.home">Home</a>
+  <a href="top.html">Top</a>
+  <a href="bottom.html">Bottom</a>
+  <a href="acc.html">Acc</a>
+  <a href="login.html" data-i18n="nav.login">Login</a>
+  <div style="border-top:1px solid #1f1f1f; padding-top:10px;">
+    <strong style="display:block;margin:6px 0" data-i18n="lang.title">Language</strong>
+    <div style="display:flex;gap:6px">
+      <button class="btn" id="lang-ko">한국어</button>
+      <button class="btn" id="lang-en">English</button>
+    </div>
+  </div>
+</aside>
+<section class="search-panel" aria-hidden="true">
+  <div class="wrap search-inner">
+    <form id="search-form" action="search.html" method="GET">
+      <div class="row">
+        <input type="text" id="search-input" name="q" placeholder="검색어를 입력하세요" autocomplete="off" />
+        <button type="submit" class="btn" data-i18n="search.search">Search</button>
+        <button type="button" class="btn btn-close" id="btn-search-close" data-i18n="search.close">닫기</button>
+      </div>
+      <div class="suggest" id="suggest"></div>
+    </form>
+  </div>
+</section>
+
+<main class="section">
+  <div class="wrap">
+    <h1 class="page-title">ACC</h1>
+    <div class="controls">
+      <select id="sort">
+        <option value="popular" data-i18n="sort.popular">인기순</option>
+        <option value="priceAsc" data-i18n="sort.priceAsc">가격 낮은순</option>
+        <option value="priceDesc" data-i18n="sort.priceDesc">가격 높은순</option>
+        <option value="nameAsc" data-i18n="sort.nameAsc">이름 A→Z</option>
+      </select>
+      <input type="number" id="min" placeholder="최소가격" />
+      <input type="number" id="max" placeholder="최대가격" />
+      <button class="btn" id="apply" data-i18n="filter.apply">적용</button>
+      <button class="btn" id="reset" data-i18n="filter.reset">초기화</button>
+    </div>
+    <div class="grid grid-3" id="prod-grid" data-category="ACC"></div>
+  </div>
+</main>
+<footer class='site-footer'><div class='wrap'><p>© <span id='y'></span> DEVAR · <a href='#' id='lang-toggle'>KO/EN</a></p></div></footer>
+<script src="script.js" defer></script></body></html>
